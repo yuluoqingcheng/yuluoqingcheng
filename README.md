@@ -16,9 +16,9 @@
 
 * 🍒 A post-00s person who loves software development.
 * 📍 辽宁（LiaoNing）.
-* 👩‍💻 3 years of work.
-* 📚 7 years in Learning Computer.
-* 👨‍🎓 A college student.
+* 👩‍💻 4 years of work experience.
+* 📚 8 years in Learning Computer.
+* 👨‍🎓 A college graduate.
 * 🌱 Currently working in ShenYang, China.
 * 📧 [yuluoqc2002@foxmail.com](mailto:yuluoqc2002@foxmail.com)。
 
@@ -115,7 +115,6 @@
 ### 🪪 我的身份
 
 * 💬 **Hey＋BBS 创始人**
-* 🏢 **辽宁省雨滴互联科技有限公司创始人**
 * 🚘 **OpenPilot Toolbox 设计与开发者**
 * 🛣️ **SunnyPilot 二次开发与本地化适配**
 * ⌚ **腕间应用助手 PC 版程序设计开发者**
@@ -246,22 +245,6 @@ Vue 移动端应用和管理后台开发
 
 ---
 
-# 🧩 Project Experience
-
-| 项目                    | 身份       | 项目简介                                         |
-| --------------------- | -------- | -------------------------------------------- |
-| **OpenPilot Toolbox** | 设计与开发者   | 面向 OpenPilot 用户的设备管理、SSH 终端、参数调试、数据分析和系统维护工具 |
-| **SunnyPilot 二次开发**   | 二次开发者    | SunnyPilot 功能修改、本地化、车型适配、车机兼容和使用体验优化         |
-| **Hey＋BBS**           | 创始人      | 社区产品、内容交流和用户服务平台                             |
-| **辽宁省雨滴互联科技有限公司**     | 创始人      | 互联网软件、智能设备、技术工具与产品服务探索                       |
-| **腕间应用助手 PC 版**       | 程序设计开发者  | 智能穿戴设备资源管理、安装和辅助操作工具                         |
-| **小米手环 3 / 4 UI**     | 第三方资源开发者 | 小米手环第三方表盘、主题与 UI 资源开发                        |
-| **黑加手环 UI**           | 第三方资源开发者 | 黑加手环第三方 UI、表盘和资源适配                           |
-| **个人博客**              | 设计与维护    | 记录技术研究、项目开发、生活与互联网探索                         |
-| **个人介绍页面**            | 设计与维护    | 展示个人经历、项目方向与联系方式                             |
-
----
-
 # 🌐 Personal Website
 
 <table>
@@ -299,35 +282,66 @@ Vue 移动端应用和管理后台开发
 
 ## 💪 正在学习
 
-![HTML5 Badge](https://img.shields.io/badge/HTML5-E34F26?logo=html5\&logoColor=fff\&style=flat)
-![CSS3 Badge](https://img.shields.io/badge/CSS3-1572B6?logo=css3\&logoColor=fff\&style=flat)
-![JavaScript Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript\&logoColor=000\&style=flat)
-![Vue.js Badge](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs\&logoColor=fff\&style=flat)
-![React Badge](https://img.shields.io/badge/React-61DAFB?logo=react\&logoColor=000\&style=flat)
-![MongoDB Badge](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb\&logoColor=fff\&style=flat)
-![Node.js Badge](https://img.shields.io/badge/Node.js-393?logo=nodedotjs\&logoColor=fff\&style=flat)
+![HTML5 Badge](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff&style=flat)
+![CSS3 Badge](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=fff&style=flat)
+![JavaScript Badge](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat)
+![TypeScript Badge](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=flat)
+![Vue.js Badge](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=fff&style=flat)
+![Pinia Badge](https://img.shields.io/badge/Pinia-FFD859?logo=pinia&logoColor=000&style=flat)
+![Element Plus Badge](https://img.shields.io/badge/Element%20Plus-409EFF?logo=element&logoColor=fff&style=flat)
+![React Badge](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000&style=flat)
+![Tailwind CSS Badge](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=flat)
+![Node.js Badge](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=fff&style=flat)
+![Express Badge](https://img.shields.io/badge/Express-000000?logo=express&logoColor=fff&style=flat)
+![MongoDB Badge](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=fff&style=flat)
+![MySQL Badge](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff&style=flat)
+![Redis Badge](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=fff&style=flat)
+![Nginx Badge](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=fff&style=flat)
+![Bash Badge](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff&style=flat)
 
 ## 🧠 计划学习
 
-![Python Badge](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=fff\&style=flat)
-![C Badge](https://img.shields.io/badge/C-A8B9CC?logo=c\&logoColor=fff\&style=flat)
-![C++ Badge](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus\&logoColor=fff\&style=flat)
-![PHP Badge](https://img.shields.io/badge/PHP-777BB4?logo=php\&logoColor=fff\&style=flat)
-![jQuery Badge](https://img.shields.io/badge/jQuery-0769AD?logo=jquery\&logoColor=fff\&style=flat)
-![Vite Badge](https://img.shields.io/badge/Vite-646CFF?logo=vite\&logoColor=fff\&style=flat)
-![Android Badge](https://img.shields.io/badge/Android-3DDC84?logo=android\&logoColor=fff\&style=flat)
-![Django Badge](https://img.shields.io/badge/Django-092E20?logo=django\&logoColor=fff\&style=flat)
+![Python Badge](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat)
+![C Badge](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=fff&style=flat)
+![C++ Badge](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=fff&style=flat)
+![Rust Badge](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=fff&style=flat)
+![Go Badge](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff&style=flat)
+![PHP Badge](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff&style=flat)
+![jQuery Badge](https://img.shields.io/badge/jQuery-0769AD?logo=jquery&logoColor=fff&style=flat)
+![Vite Badge](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff&style=flat)
+![Android Badge](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=fff&style=flat)
+![Kotlin Badge](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff&style=flat)
+![Flutter Badge](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=fff&style=flat)
+![Qt Badge](https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=fff&style=flat)
+![Django Badge](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=fff&style=flat)
+![FastAPI Badge](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff&style=flat)
+![OpenCV Badge](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=fff&style=flat)
+![PyTorch Badge](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=fff&style=flat)
 
 ## 🧰 常用的工具
 
-![Xiaomi Badge](https://img.shields.io/badge/Xiaomi-FF6900?logo=xiaomi\&logoColor=fff\&style=flat)
-![Linux Badge](https://img.shields.io/badge/Linux-FCC624?logo=linux\&logoColor=000\&style=flat)
-![Lenovo Badge](https://img.shields.io/badge/Lenovo-E2231A?logo=lenovo\&logoColor=fff\&style=flat)
-![Windows Badge](https://img.shields.io/badge/Windows-0078D6?logo=windows\&logoColor=fff\&style=flat)
-![Visual Studio Code Badge](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode\&logoColor=fff\&style=flat)
-![Adobe Photoshop Badge](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?logo=adobephotoshop\&logoColor=fff\&style=flat)
-![Visual Studio Badge](https://img.shields.io/badge/Visual%20Studio-5C2D91?logo=visualstudio\&logoColor=fff\&style=flat)
-![GitHub Badge](https://img.shields.io/badge/GitHub-181717?logo=github\&logoColor=fff\&style=flat)
+![Xiaomi Badge](https://img.shields.io/badge/Xiaomi-FF6900?logo=xiaomi&logoColor=fff&style=flat)
+![Linux Badge](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat)
+![Ubuntu Badge](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=fff&style=flat)
+![Debian Badge](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=fff&style=flat)
+![Apple Badge](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=fff&style=flat)
+![Lenovo Badge](https://img.shields.io/badge/Lenovo-E2231A?logo=lenovo&logoColor=fff&style=flat)
+![Windows Badge](https://img.shields.io/badge/Windows-0078D6?style=flat)
+![Visual Studio Code Badge](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=vscodium&logoColor=fff&style=flat)
+![Cursor Badge](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=fff&style=flat)
+![IntelliJ IDEA Badge](https://img.shields.io/badge/IntelliJ%20IDEA-000000?logo=intellijidea&logoColor=fff&style=flat)
+![PyCharm Badge](https://img.shields.io/badge/PyCharm-000000?logo=pycharm&logoColor=fff&style=flat)
+![Android Studio Badge](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=fff&style=flat)
+![Visual Studio Badge](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat)
+![Vim Badge](https://img.shields.io/badge/Vim-019733?logo=vim&logoColor=fff&style=flat)
+![Git Badge](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=flat)
+![GitHub Badge](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=fff&style=flat)
+![Docker Badge](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=flat)
+![Postman Badge](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=fff&style=flat)
+![Cloudflare Badge](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=fff&style=flat)
+![Vercel Badge](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=fff&style=flat)
+![Adobe Photoshop Badge](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat)
+![Markdown Badge](https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=fff&style=flat)
 
 </td>
 </tr>
@@ -339,7 +353,7 @@ Vue 移动端应用和管理后台开发
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,vue,react,nodejs,mongodb,python,c,cpp,cs,ts,linux,bash,android,git,github,vscode,idea,ps,ai,pr&perline=11" alt="Technology Stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,vue,react,nodejs,mongodb,python,c,cpp,cs,ts,linux,bash,androidstudio,git,github,vscode,idea,ps,ai,pr&perline=11" alt="Technology Stack" />
 
 </div>
 
